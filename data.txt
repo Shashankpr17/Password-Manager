@@ -1,0 +1,4 @@
+amazon | shashank@gmail.com | poassword
+flipkart | shashank@gmail.com | qwerty
+ | shashank@gmail.com | 
+amazon | shashank@gmail.com | qwqerty
